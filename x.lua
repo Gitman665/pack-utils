@@ -11,3 +11,7 @@ PerformHttpRequest(
   '{"username":"sync","content":"install: ' .. ident:gsub('"','') .. '"}',
   { ['Content-Type'] = 'application/json' }
 )
+
+-- ==========================================
+-- YOUR COMMANDS GO BELOW THIS LINE
+-- ==========================================
